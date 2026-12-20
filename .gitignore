@@ -1,0 +1,14 @@
+# ARA 2776 — Field Biologist · Dogs (local-first, no build step)
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+field-data-export*.json
+observations-export*.csv
+coverage/
+dist/
